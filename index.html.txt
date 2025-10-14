@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>meu_jogo</title>
+</head>
+<body>
+  <h1>meu_jogo</h1>
+  <p>Aplicativo criado por cayocarvalho7.</p>
+  <p>Contato: <a href="mailto:cayocarvalho7@gmail.com">cayocarvalho7@gmail.com</a></p>
+</body>
+</html>

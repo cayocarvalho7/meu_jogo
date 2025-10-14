@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Termos de Serviço - meu_jogo</title>
+</head>
+<body>
+  <h1>Termos de Serviço</h1>
+  <p>O aplicativo <strong>meu_jogo</strong> é fornecido apenas para fins de entretenimento.</p>
+  <p>O uso do aplicativo implica concordância com estes termos.</p>
+</body>
+</html>
